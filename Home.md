@@ -1,2 +1,1 @@
-Testing
-
+Testing of Azure Function.
